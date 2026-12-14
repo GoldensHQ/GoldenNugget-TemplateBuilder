@@ -2,13 +2,15 @@
   <img src="assets/icon.png" width="128" height="128" alt="Batter Builder icon">
 </p>
 
-<h1 align="center">Batter Builder</h1>
+<h1 align="center">Batter Builder (Legacy)</h1>
 
 <p align="center">
   <a href="https://github.com/GoldenNugget-Team/GoldenNugget-TemplateBuilder/releases/latest">Download</a> ·
   <a href="https://github.com/GoldenNugget-Team/GoldenNugget-Presets">Community catalog</a> ·
   <a href="https://github.com/GoldenNugget-Team/GoldenNugget">GoldenNugget</a>
 </p>
+# This app have been deprecated and no longer used.
+# Switch to [templatebuild](https://github.com/GoldensHQ/templatebuild)
 
 A visual editor for [GoldenNugget](https://github.com/GoldenNugget-Team/GoldenNugget)
 `.batter` templates with **community tweaks**: switches, sliders, text boxes and
